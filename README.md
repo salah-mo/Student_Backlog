@@ -38,38 +38,3 @@ One file per task. These files are the **source of truth for task requirements**
 | [W02-04.md](Week%20-%202/W02-04.md) | Drills + Guessing Game v1                                        |
 | [W02-05.md](Week%20-%202/W02-05.md) | Article — Managing Complexity                                    |
 | [W02-06.md](Week%20-%202/W02-06.md) | Week 2 review                                                    |
-
-## Week 3
-
-| File                   | Task                              |
-| ---------------------- | --------------------------------- |
-| [W03-01.md](W03-01.md) | Book — Ch. 4, Working Iteratively |
-| [W03-02.md](W03-02.md) | Git PR workflow                   |
-
-## Week 4
-
-| File                   | Task                                             |
-| ---------------------- | ------------------------------------------------ |
-| [W04-01.md](W04-01.md) | Rebuild Guessing Game incrementally (v2) via PRs |
-| [W04-02.md](W04-02.md) | Article — Iterative Work                         |
-| [W04-03.md](W04-03.md) | Week 3 review                                    |
-| [W04-04.md](W04-04.md) | Strings and chars                                |
-
-## Week 5
-
-| File                   | Task                                                                  |
-| ---------------------- | --------------------------------------------------------------------- |
-| [W05-01.md](W05-01.md) | Reference vs value — stack/heap picture, aliasing, null, immutability |
-| [W05-02.md](W05-02.md) | GATE 1A — Fundamentals fluency                                        |
-| [W05-03.md](W05-03.md) | Book — Ch. 5, Feedback                                                |
-| [W05-04.md](W05-04.md) | Maven setup                                                           |
-
-## Week 6
-
-| File                   | Task                                        |
-| ---------------------- | ------------------------------------------- |
-| [W06-01.md](W06-01.md) | OOP Part 1 + TDD intro                      |
-| [W06-02.md](W06-02.md) | GradeBook + first JUnit tests (red → green) |
-| [W06-03.md](W06-03.md) | Article — Feedback and Testing              |
-| [W06-04.md](W06-04.md) | GATE 1 review + pair programming            |
-| [W06-05.md](W06-05.md) | Book — Ch. 6, Incrementalism                |
